@@ -10,6 +10,7 @@ You can visit my [website](https://andros.dev) and find all [my repositories](ht
 - [Posts](https://andros.dev/blog/): I usually publish post regularly on my blog.
 - [Tyrtulia](https://git.andros.dev/andros/tyrtulia): A headless forum for small multi-user servers.
 - [Django LiveView](https://django-liveview.andros.dev/): It is a framework for creating Realtime SPAs using HTML over the Wire technology. [Source Code](https://github.com/Django-LiveView/liveview)
+- [django-asgi-realtime](https://pypi.org/project/django-asgi-realtime/): WebSockets in Django's own request cycle, without Channels or Daphne. [Source Code](https://github.com/tanrax/django-asgi-realtime)
 
 
 ### Living projects that I maintain
